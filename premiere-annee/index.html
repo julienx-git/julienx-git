@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Première année | Portfolio Julien</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #172235;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav .logo {
+            color: #60a5fa;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        /* HEADER */
+
+        header {
+            text-align: center;
+            padding: 85px 20px;
+            background: linear-gradient(135deg, #172235, #1e3a5f);
+        }
+
+        header h1 {
+            font-size: 42px;
+            color: #60a5fa;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            color: #cbd5e1;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* CONTENU */
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            font-size: 28px;
+            color: #60a5fa;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        /* PROJETS */
+
+        .project {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 45px;
+        }
+
+        .project h2 {
+            color: #60a5fa;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            margin-bottom: 25px;
+        }
+
+        .project-image {
+            width: 100%;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 1px solid #475569;
+        }
+
+        .project h3 {
+            color: #93c5fd;
+            margin: 25px 0 10px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .technologies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tech {
+            background: #263b59;
+            color: #93c5fd;
+            padding: 7px 14px;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        pre {
+            background: #0b1220;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            color: #93c5fd;
+            margin-top: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            background: #172235;
+            color: #94a3b8;
+            border-top: 1px solid #334155;
+        }
+
+        footer a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 13px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            .project {
+                padding: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <div class="logo">MON PORTFOLIO</div>
+
+        <div>
+            <a href="../index.html">Accueil</a>
+            <a href="../deuxieme-annee/index.html">Année 2</a>
+            <a href="../troisieme-annee/index.html">Année 3</a>
+        </div>
+    </nav>
+
+
+    <!-- PRESENTATION -->
+
+    <header>
+
+        <h1>Première année</h1>
+
+        <p>
+            Découvrez les projets réalisés durant ma première année
+            de formation en informatique. Cette année m'a permis
+            d'acquérir mes premières compétences en programmation,
+            en algorithmique et en développement web.
+        </p>
+
+    </header>
+
+
+    <main class="container">
+
+        <h2 class="section-title">Mes projets</h2>
+
+
+        <!-- PROJET 1 -->
+
+        <section class="project">
+
+            <h2>01. Optimisation d'itinéraire</h2>
+
+            <p class="subtitle">
+                Livraison Pokémon – Développement Java
+            </p>
+
+            <img
+                src="../img/appli_IHM.PNG"
+                alt="Interface de l'application de livraison Pokémon"
+                class="project-image"
+            >
+
+            <h3>Présentation</h3>
+
+            <p>
+                Projet développé en Java dans le cadre d'un module
+                d'exploration algorithmique.
+
+                L'objectif était de modéliser un système de livraisons
+                respectant des contraintes de précédence
+                (vendeur → acheteur) tout en optimisant les distances
+                parcourues.
+            </p>
+
+            <h3>Approche technique</h3>
+
+            <img
+                src="../img/sae_IHM_algo.PNG"
+                alt="Illustration de l'algorithme d'optimisation"
+                class="project-image"
+            >
+
+            <ul>
+                <li>Modélisation par graphe orienté.</li>
+                <li>Vérification des dépendances via tri topologique.</li>
+                <li>Optimisation par algorithme A*.</li>
+                <li>Calcul dynamique des distances.</li>
+            </ul>
+
+            <h3>Structure du projet</h3>
+
+            <pre>
+src/
+ ├── Graphe.java
+ ├── GrapheLivraison.java
+ ├── LectureScenario.java
+            </pre>
+
+            <h3>Technologies utilisées</h3>
+
+            <div class="technologies">
+                <span class="tech">Java</span>
+                <span class="tech">Algorithmique</span>
+                <span class="tech">Graphes</span>
+                <span class="tech">Algorithme A*</span>
+            </div>
+
+        </section>
+
+
+        <!-- PROJET 2 -->
+
+        <section class="project">
+
+            <h2>02. Gestion de parc informatique</h2>
+
+            <p class="subtitle">
+                Application Web – Gestion et inventaire
+            </p>
+
+            <img
+                src="../assets/project-web-hero.png"
+                alt="Présentation de l'application web"
+                class="project-image"
+            >
+
+            <h3>Présentation</h3>
+
+            <p>
+                Application web permettant la gestion complète
+                d'un parc informatique : inventaire, comptes
+                utilisateurs, import de données et suivi du matériel.
+
+                L'objectif est de centraliser les informations
+                relatives au matériel informatique et de faciliter
+                leur gestion.
+            </p>
+
+            <h3>Fonctionnalités</h3>
+
+            <img
+                src="../assets/web-interface-overview.png"
+                alt="Interface de gestion du parc informatique"
+                class="project-image"
+            >
+
+            <ul>
+                <li>Authentification sécurisée.</li>
+                <li>Gestion des techniciens.</li>
+                <li>Ajout et suppression de matériel.</li>
+                <li>Import de fichiers CSV.</li>
+                <li>Consultation centralisée de l'inventaire.</li>
+            </ul>
+
+            <h3>Technologies utilisées</h3>
+
+            <div class="technologies">
+                <span class="tech">HTML</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+                <span class="tech">Backend</span>
+                <span class="tech">SQL</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 – Portfolio Julien</p>
+
+        <p>
+            <a href="../index.html">Retour à l'accueil</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>
