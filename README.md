@@ -1,90 +1,103 @@
+
 <div align="center">
-  <img src="gifs/avion.gif" width="100%">
+
+  <img src="gifs/avion.gif" width="100%" alt="Bienvenue sur mon portfolio">
+
+  # 👋 Bienvenue sur mon portfolio !
+
+  ### Développeur en formation | Portfolio
+
+  Découvrez mon parcours, mes compétences et les projets
+  réalisés durant mes trois années de formation.
+
+  **JAVA · PHP · PYTHON · HTML · CSS · JAVASCRIPT · PostgreSQL**
+
+  <br>
+
+  [🏠 Accueil](https://TON-PSEUDO.github.io/NOM-DU-DEPOT/)
+  &nbsp; • &nbsp;
+  [📁 Mes projets](https://TON-PSEUDO.github.io/NOM-DU-DEPOT/)
+
 </div>
-<p align="center">
-  👋 Bienvenue sur mon portfolio !  
-  Vous découvrirez ici l’ensemble des projets que j’ai réalisés ces deux dernières années en  
-  <strong>JAVA</strong>, <strong>PHP</strong>, <strong>PYTHON</strong>, <strong>HTML</strong>, <strong>CSS</strong> et <strong>PostgreSQL</strong>.  
-  Bonne visite 🚀
-</p>
-
-<br><br>
-
-<br><br>
 
 ---
 
-# Optimisation d’itinéraire  
-### Livraison Pokémon – Java
-
-<p align="center">
-  <img src="img/appli_IHM.PNG" width="85%">
-</p>
-
-## Présentation
-
-Projet développé en Java dans le cadre d’un module d’exploration algorithmique.  
-L’objectif était de modéliser un système de livraisons respectant des contraintes de précédence (vendeur → acheteur) tout en optimisant les distances parcourues.
-
----
-
-## Approche technique
-
-<p align="center">
-  <img src="img/sae_IHM_algo.PNG" width="70%">
-</p>
-
-- Modélisation par graphe orienté  
-- Vérification des dépendances via tri topologique  
-- Optimisation par algorithme A*  
-- Calcul dynamique des distances  
-
----
-
-## Structure
-
-```bash
-src/
- ├── Graphe.java
- ├── GrapheLivraison.java
- ├── LectureScenario.java
-```
-
----
-
-# Gestion de parc informatique  
-### Application Web
-
-<p align="center">
-  <img src="assets/project-web-hero.png" width="85%">
-</p>
-
-## Présentation
-
-Application web permettant la gestion complète d’un parc informatique : inventaire, comptes utilisateurs, import de données et suivi du matériel.
-
----
-
-## Fonctionnalités
-
-<p align="center">
-  <img src="assets/web-interface-overview.png" width="70%">
-</p>
-
-- Authentification sécurisée  
-- Gestion des techniciens  
-- Ajout / suppression de matériel  
-- Import CSV  
-- Consultation centralisée de l’inventaire  
-
----
-
-## Technologies
-
-HTML · CSS · JavaScript · Backend · Base de données SQL  
-
-<br><br>
+## 🚀 Découvrez mes projets
 
 <div align="center">
-  <img src="assets/footer-minimal.png" width="100%">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 📘 Première année
+
+Premiers pas dans le développement informatique.
+
+<br>
+
+<a href="https://TON-PSEUDO.github.io/NOM-DU-DEPOT/premiere-annee/">
+  <img src="https://img.shields.io/badge/Découvrir-mes_projets-blue?style=for-the-badge" alt="Découvrir les projets de première année">
+</a>
+
+</td>
+
+<td align="center" width="33%">
+
+### 💻 Deuxième année
+
+Des projets plus complets et des compétences approfondies.
+
+<br>
+
+<a href="https://TON-PSEUDO.github.io/NOM-DU-DEPOT/deuxieme-annee/">
+  <img src="https://img.shields.io/badge/Découvrir-mes_projets-purple?style=for-the-badge" alt="Découvrir les projets de deuxième année">
+</a>
+
+</td>
+
+<td align="center" width="33%">
+
+### 🎓 Troisième année
+
+Mes réalisations et projets de dernière année.
+
+<br>
+
+<a href="https://TON-PSEUDO.github.io/NOM-DU-DEPOT/troisieme-annee/">
+  <img src="https://img.shields.io/badge/Découvrir-mes_projets-green?style=for-the-badge" alt="Découvrir les projets de troisième année">
+</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🛠️ Technologies utilisées
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Merci pour votre visite !
+
+N'hésitez pas à explorer mes différents projets.
+
+<img src="assets/footer-minimal.png" width="100%" alt="Portfolio footer">
+
 </div>
