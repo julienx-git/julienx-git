@@ -10,11 +10,11 @@
 
   <br>
 
-  [![Première année](https://img.shields.io/badge/1ère_année-Découvrir-blue?style=for-the-badge)](https://julienx-hub.github.io/NOM-DU-DEPOT/premiere-annee/)
+  [![Première année](https://img.shields.io/badge/1ère_année-Découvrir-blue?style=for-the-badge)](https://julienx-hub.github.io/premiere-annee/)
 
-  [![Deuxième année](https://img.shields.io/badge/2ème_année-Découvrir-purple?style=for-the-badge)](https://julienx-hub.github.io/NOM-DU-DEPOT/deuxieme-annee/)
+  [![Deuxième année](https://img.shields.io/badge/2ème_année-Découvrir-purple?style=for-the-badge)](https://julienx-hub.github.io/deuxieme-annee/)
 
-  [![Troisième année](https://img.shields.io/badge/3ème_année-Découvrir-green?style=for-the-badge)](https://julienx-hub.github.io/NOM-DU-DEPOT/troisieme-annee/)
+  [![Troisième année](https://img.shields.io/badge/3ème_année-Découvrir-green?style=for-the-badge)](https://julienx-hub.github.io/troisieme-annee/)
 
 </div>
 
