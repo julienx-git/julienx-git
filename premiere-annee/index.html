@@ -19,7 +19,7 @@
             font-family: Arial, sans-serif;
             background: #101827;
             color: #e5e7eb;
-            line-height: 1.7;
+            line-height: 1.8;
         }
 
         /* NAVIGATION */
@@ -66,7 +66,7 @@
 
         header p {
             color: #cbd5e1;
-            max-width: 700px;
+            max-width: 750px;
             margin: auto;
         }
 
@@ -81,7 +81,7 @@
         .section-title {
             font-size: 28px;
             color: #60a5fa;
-            margin-bottom: 35px;
+            margin-bottom: 40px;
             text-align: center;
         }
 
@@ -91,14 +91,14 @@
             background: #1e293b;
             border: 1px solid #334155;
             border-radius: 15px;
-            padding: 30px;
-            margin-bottom: 45px;
+            padding: 35px;
+            margin-bottom: 50px;
         }
 
         .project h2 {
             color: #60a5fa;
-            font-size: 25px;
-            margin-bottom: 8px;
+            font-size: 27px;
+            margin-bottom: 5px;
         }
 
         .subtitle {
@@ -109,17 +109,25 @@
         .project-image {
             width: 100%;
             border-radius: 10px;
-            margin: 20px 0;
+            margin: 25px 0;
             border: 1px solid #475569;
         }
 
         .project h3 {
             color: #93c5fd;
-            margin: 25px 0 10px;
+            margin: 30px 0 12px;
+            font-size: 19px;
+        }
+
+        .project p {
+            margin-bottom: 15px;
+            color: #cbd5e1;
+            text-align: justify;
         }
 
         ul {
             padding-left: 25px;
+            color: #cbd5e1;
         }
 
         li {
@@ -150,6 +158,12 @@
             margin-top: 15px;
         }
 
+        .project-number {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
         /* FOOTER */
 
         footer {
@@ -165,7 +179,10 @@
             text-decoration: none;
         }
 
+        /* RESPONSIVE */
+
         @media (max-width: 650px) {
+
             nav {
                 flex-direction: column;
                 gap: 15px;
@@ -181,7 +198,11 @@
             }
 
             .project {
-                padding: 18px;
+                padding: 20px;
+            }
+
+            .container {
+                padding: 35px 15px;
             }
         }
 
@@ -193,6 +214,7 @@
     <!-- NAVIGATION -->
 
     <nav>
+
         <div class="logo">MON PORTFOLIO</div>
 
         <div>
@@ -200,6 +222,7 @@
             <a href="../deuxieme-annee/index.html">Année 2</a>
             <a href="../troisieme-annee/index.html">Année 3</a>
         </div>
+
     </nav>
 
 
@@ -213,7 +236,8 @@
             Découvrez les projets réalisés durant ma première année
             de formation en informatique. Cette année m'a permis
             d'acquérir mes premières compétences en programmation,
-            en algorithmique et en développement web.
+            en algorithmique et en développement logiciel à travers
+            différents projets concrets.
         </p>
 
     </header>
@@ -224,11 +248,13 @@
         <h2 class="section-title">Mes projets</h2>
 
 
-        <!-- PROJET 1 -->
+        <!-- PROJET 1 : JAVA -->
 
         <section class="project">
 
-            <h2>01. Optimisation d'itinéraire</h2>
+            <div class="project-number">PROJET 01</div>
+
+            <h2>Optimisation d'itinéraire</h2>
 
             <p class="subtitle">
                 Livraison Pokémon – Développement Java
@@ -240,19 +266,34 @@
                 class="project-image"
             >
 
-            <h3>Présentation</h3>
+            <h3>Présentation du projet</h3>
 
             <p>
-                Projet développé en Java dans le cadre d'un module
-                d'exploration algorithmique.
-
-                L'objectif était de modéliser un système de livraisons
-                respectant des contraintes de précédence
-                (vendeur → acheteur) tout en optimisant les distances
-                parcourues.
+                Ce projet a été réalisé dans le cadre d'une SAÉ
+                d'exploration algorithmique. Il consiste à concevoir
+                et développer en Java un système d'optimisation
+                d'itinéraires destiné à organiser des livraisons
+                entre différents membres d'une association Pokémon.
             </p>
 
-            <h3>Approche technique</h3>
+            <p>
+                Le principe est de permettre à plusieurs participants
+                d'échanger des objets Pokémon tout en organisant les
+                déplacements nécessaires pour effectuer les différentes
+                livraisons. Chaque échange implique une relation entre
+                un vendeur et un acheteur, ce qui introduit des
+                contraintes de précédence à respecter lors de la
+                construction de l'itinéraire.
+            </p>
+
+            <p>
+                L'enjeu principal du projet est de trouver un parcours
+                cohérent permettant de satisfaire l'ensemble des
+                contraintes imposées, tout en limitant autant que
+                possible la distance totale parcourue.
+            </p>
+
+            <h3>Approche algorithmique</h3>
 
             <img
                 src="../img/sae_IHM_algo.PNG"
@@ -260,87 +301,186 @@
                 class="project-image"
             >
 
-            <ul>
-                <li>Modélisation par graphe orienté.</li>
-                <li>Vérification des dépendances via tri topologique.</li>
-                <li>Optimisation par algorithme A*.</li>
-                <li>Calcul dynamique des distances.</li>
-            </ul>
+            <p>
+                Pour répondre à cette problématique, nous avons
+                développé une solution reposant sur la modélisation
+                par graphes. Les différentes villes et étapes de
+                livraison sont représentées sous forme de sommets,
+                tandis que les relations entre elles permettent de
+                construire un réseau de déplacements exploitable
+                par les algorithmes de recherche.
+            </p>
 
-            <h3>Structure du projet</h3>
+            <p>
+                Une attention particulière a été portée à la gestion
+                des dépendances entre les livraisons. Certaines étapes
+                ne peuvent être réalisées qu'après d'autres.
+                Le recours au tri topologique permet ainsi d'étudier
+                les relations de précédence et de vérifier qu'un
+                ordre de réalisation cohérent peut être établi.
+            </p>
+
+            <p>
+                La recherche d'un itinéraire optimisé repose également
+                sur l'utilisation de l'algorithme A*, qui permet
+                d'explorer les possibilités de déplacement en
+                s'appuyant sur une estimation du coût restant
+                jusqu'à la destination. Cette approche permet de
+                rechercher des chemins pertinents sans devoir
+                explorer systématiquement toutes les possibilités.
+            </p>
+
+            <h3>Organisation du code</h3>
+
+            <p>
+                Le développement a été organisé autour de plusieurs
+                classes Java afin de séparer la gestion des structures
+                de données, la logique propre aux livraisons et
+                la lecture des scénarios.
+            </p>
 
             <pre>
 src/
  ├── Graphe.java
  ├── GrapheLivraison.java
- ├── LectureScenario.java
+ └── LectureScenario.java
             </pre>
+
+            <h3>Compétences mobilisées</h3>
+
+            <ul>
+                <li>Modélisation de problèmes complexes à l'aide de graphes orientés.</li>
+                <li>Manipulation de structures de données.</li>
+                <li>Implémentation d'algorithmes de recherche et d'optimisation.</li>
+                <li>Utilisation du tri topologique pour gérer les dépendances.</li>
+                <li>Utilisation de l'algorithme A* pour rechercher des itinéraires.</li>
+                <li>Conception d'une architecture logicielle structurée en Java.</li>
+                <li>Analyse et résolution de problèmes algorithmiques.</li>
+            </ul>
 
             <h3>Technologies utilisées</h3>
 
             <div class="technologies">
                 <span class="tech">Java</span>
                 <span class="tech">Algorithmique</span>
-                <span class="tech">Graphes</span>
+                <span class="tech">Graphes orientés</span>
                 <span class="tech">Algorithme A*</span>
+                <span class="tech">Tri topologique</span>
             </div>
+
+            <h3>Objectif final</h3>
+
+            <p>
+                Transformer un problème de livraison comportant
+                plusieurs contraintes en une solution algorithmique
+                capable de construire et d'optimiser un parcours
+                de livraison.
+            </p>
 
         </section>
 
 
-        <!-- PROJET 2 -->
+        <!-- PROJET 2 : BOMBERMAN -->
 
         <section class="project">
 
-            <h2>02. Gestion de parc informatique</h2>
+            <div class="project-number">PROJET 02</div>
+
+            <h2>Bomberman</h2>
 
             <p class="subtitle">
-                Application Web – Gestion et inventaire
+                Jeu vidéo développé en Python
             </p>
 
             <img
-                src="../assets/project-web-hero.png"
-                alt="Présentation de l'application web"
+                src="../gifs/bomber.gif"
+                alt="Animation du jeu Bomberman"
                 class="project-image"
             >
 
-            <h3>Présentation</h3>
+            <h3>Présentation du projet</h3>
 
             <p>
-                Application web permettant la gestion complète
-                d'un parc informatique : inventaire, comptes
-                utilisateurs, import de données et suivi du matériel.
-
-                L'objectif est de centraliser les informations
-                relatives au matériel informatique et de faciliter
-                leur gestion.
+                Bomberman est un jeu vidéo développé en Python à
+                l'aide de la bibliothèque Tkinter Easy. Inspiré du
+                célèbre jeu Bomberman, ce projet consiste à contrôler
+                un personnage évoluant dans un labyrinthe, où il doit
+                poser des bombes pour détruire des obstacles et
+                éliminer des ennemis tout en évitant leurs déplacements
+                et les explosions.
             </p>
 
-            <h3>Fonctionnalités</h3>
+            <p>
+                Le jeu intègre plusieurs mécaniques : un système
+                de déplacement sur une grille, la pose et la gestion
+                des bombes, des explosions à propagation, ainsi que
+                des fantômes qui apparaissent progressivement et se
+                déplacent de manière aléatoire.
+            </p>
 
-            <img
-                src="../assets/web-interface-overview.png"
-                alt="Interface de gestion du parc informatique"
-                class="project-image"
-            >
+            <p>
+                La destruction des murs permet de faire évoluer
+                le terrain et de récupérer des bonus (power-ups).
+                Un système de progression vient enrichir l'expérience
+                de jeu : le joueur accumule des points, gagne des
+                niveaux et améliore progressivement ses capacités,
+                notamment son nombre de vies et le rayon d'explosion
+                des bombes.
+            </p>
+
+            <p>
+                La partie est également rythmée par un compte à
+                rebours et un système de gestion des vies, qui
+                ajoutent une dimension de progression et de défi
+                tout au long de la partie.
+            </p>
+
+            <h3>Fonctionnalités principales</h3>
 
             <ul>
-                <li>Authentification sécurisée.</li>
-                <li>Gestion des techniciens.</li>
-                <li>Ajout et suppression de matériel.</li>
-                <li>Import de fichiers CSV.</li>
-                <li>Consultation centralisée de l'inventaire.</li>
+                <li>Déplacement du personnage au clavier.</li>
+                <li>Pose de bombes avec déclenchement automatique après un délai.</li>
+                <li>Destruction des murs et propagation des explosions.</li>
+                <li>Apparition et déplacement dynamique des ennemis.</li>
+                <li>Gestion des collisions et des interactions.</li>
+                <li>Système de score, de vies et de niveaux.</li>
+                <li>Bonus permettant d'améliorer les capacités du joueur.</li>
+                <li>Interface graphique avec affichage des informations en temps réel.</li>
+                <li>Gestion d'un compte à rebours.</li>
+            </ul>
+
+            <h3>Compétences mobilisées</h3>
+
+            <ul>
+                <li>Programmation en Python.</li>
+                <li>Programmation orientée événement et gestion des entrées clavier.</li>
+                <li>Manipulation de listes, dictionnaires et ensembles.</li>
+                <li>Création et gestion d'une interface graphique.</li>
+                <li>Gestion des collisions, des coordonnées et des déplacements sur une grille.</li>
+                <li>Conception de mécaniques de jeu et gestion de la logique applicative.</li>
+                <li>Organisation du code et gestion des interactions entre les éléments du jeu.</li>
             </ul>
 
             <h3>Technologies utilisées</h3>
 
             <div class="technologies">
-                <span class="tech">HTML</span>
-                <span class="tech">CSS</span>
-                <span class="tech">JavaScript</span>
-                <span class="tech">Backend</span>
-                <span class="tech">SQL</span>
+                <span class="tech">Python</span>
+                <span class="tech">Tkinter Easy</span>
+                <span class="tech">Interface graphique</span>
+                <span class="tech">Algorithmique</span>
+                <span class="tech">Programmation événementielle</span>
             </div>
+
+            <h3>Objectif du projet</h3>
+
+            <p>
+                Concevoir un jeu vidéo fonctionnel intégrant
+                différentes mécaniques de gameplay, une interface
+                graphique interactive et un système de progression.
+                Ce projet m'a permis de renforcer mes compétences
+                en programmation Python, en logique algorithmique
+                et en développement d'interfaces graphiques.
+            </p>
 
         </section>
 
