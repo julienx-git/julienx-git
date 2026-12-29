@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troisième année | Portfolio Julien</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: #e5e7eb;
+            line-height: 1.8;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #172235;
+            border-bottom: 1px solid #334155;
+        }
+        nav .logo { color: #60a5fa; font-size: 21px; font-weight: bold; }
+        nav a {
+            color: #cbd5e1; text-decoration: none; margin-left: 20px;
+            transition: 0.3s;
+        }
+        nav a:hover { color: #60a5fa; }
+        header {
+            text-align: center;
+            padding: 85px 20px;
+            background: linear-gradient(135deg, #172235, #1e3a5f);
+        }
+        header h1 { font-size: 42px; color: #60a5fa; margin-bottom: 15px; }
+        header p { color: #cbd5e1; max-width: 750px; margin: auto; }
+        .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
+        .section-title {
+            font-size: 28px; color: #60a5fa; margin-bottom: 40px; text-align: center;
+        }
+        .project {
+            background: #1e293b; border: 1px solid #334155;
+            border-radius: 15px; padding: 35px; margin-bottom: 50px;
+        }
+        .project h2 { color: #60a5fa; font-size: 27px; margin-bottom: 5px; }
+        .subtitle { color: #94a3b8; margin-bottom: 25px; }
+        .project-image {
+            width: 100%; border-radius: 10px; margin: 25px 0;
+            border: 1px solid #475569;
+        }
+        .project h3 { color: #93c5fd; margin: 30px 0 12px; font-size: 19px; }
+        .project p { margin-bottom: 15px; color: #cbd5e1; text-align: justify; }
+        ul { padding-left: 25px; color: #cbd5e1; }
+        li { margin-bottom: 8px; }
+        .technologies { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+        .tech {
+            background: #263b59; color: #93c5fd; padding: 7px 14px;
+            border-radius: 6px; font-size: 13px;
+        }
+        pre {
+            background: #0b1220; padding: 20px; border-radius: 8px;
+            overflow-x: auto; color: #93c5fd; margin-top: 15px;
+        }
+        .project-number { color: #64748b; font-size: 14px; margin-bottom: 8px; }
+        .step {
+            background: #172235; border-left: 3px solid #60a5fa;
+            padding: 14px 18px; border-radius: 7px; margin: 12px 0;
+        }
+        .step strong { color: #93c5fd; display: block; margin-bottom: 3px; }
+        .project a, footer a { color: #60a5fa; text-decoration: none; }
+        .project a:hover, footer a:hover { text-decoration: underline; }
+        footer {
+            text-align: center; padding: 35px 20px; background: #172235;
+            color: #94a3b8; border-top: 1px solid #334155;
+        }
+        footer a { color: #60a5fa; }
+        @media (max-width: 650px) {
+            nav { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 7px; font-size: 13px; }
+            header h1 { font-size: 30px; }
+            .project { padding: 20px; }
+            .container { padding: 35px 15px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">MON PORTFOLIO</div>
+        <div>
+            <a href="https://github.com/julienx-git/julienx-git">Accueil</a>
+            <a href="../deuxieme-annee/index.html">Année 2</a>
+            <a href="index.html">Année 3</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Troisième année</h1>
+        <p>
+            Découvrez un projet consacré au calcul distribué.
+            Il associe une interface web, des communications SSH
+            et un cluster de Raspberry Pi pour lancer des simulations Monte-Carlo.
+        </p>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Mes projets</h2>
+
+        <section class="project">
+            <div class="project-number">PROJET 01</div>
+            <h2>Pilotage d'un cluster Raspberry Pi avec MPI</h2>
+            <p class="subtitle">Interface web locale et calculs distribués Monte-Carlo</p>
+
+            <h3>Présentation du projet</h3>
+            <p>
+                Le projet consiste à piloter des calculs distribués depuis une interface web
+                hébergée sur un Raspberry Pi 4. L'utilisateur peut vérifier la disponibilité
+                d'une machine distante, puis demander l'exécution de programmes Python
+                répartis entre plusieurs processus grâce à MPI.
+            </p>
+            <p>
+                Deux machines assurent le fonctionnement : le Raspberry Pi 4 « Groupe5 »
+                héberge Apache2 et PHP ; la machine « frontal » reçoit les commandes
+                et lance les calculs sur le cluster.
+            </p>
+
+            <h3>Fonctionnement, étape par étape</h3>
+            <div class="step">
+                <strong>1. Préparer le serveur web</strong>
+                Installation et activation d'Apache2, de PHP et du client OpenSSH sur le Raspberry Pi 4.
+            </div>
+            <div class="step">
+                <strong>2. Relier les deux machines</strong>
+                Mise en place d'une connexion SSH par clé ED25519 entre Apache et la machine distante.
+            </div>
+            <div class="step">
+                <strong>3. Vérifier la connexion</strong>
+                La page d'accueil contrôle le ping, l'accès au port SSH et l'ouverture d'une session distante.
+            </div>
+            <div class="step">
+                <strong>4. Choisir un calcul</strong>
+                La seconde page permet de sélectionner un script Python, le nombre de processus MPI et le nombre de tirages.
+            </div>
+            <div class="step">
+                <strong>5. Lancer le calcul distribué</strong>
+                PHP transmet la commande à la machine distante via SSH, qui exécute le programme avec MPI.
+            </div>
+            <div class="step">
+                <strong>6. Consulter le résultat</strong>
+                La page affiche la commande exécutée, les messages du programme et son code de retour.
+            </div>
+
+            <h3>Les scripts de calcul</h3>
+            <p>Trois variantes de programmes Python peuvent être sélectionnées :</p>
+            <ul>
+                <li><code>carlo.py</code></li>
+                <li><code>carlo_optimized.py</code></li>
+                <li><code>carlo_optimized_numpy.py</code></li>
+            </ul>
+
+            <h3>Architecture du projet</h3>
+            <pre>Utilisateur
+    |
+Navigateur web
+    |
+Raspberry Pi 4 - Groupe5
+    |-- Apache2 / PHP
+    |-- index.php : contrôle de connexion
+    |-- scripts.php : choix et lancement
+    |
+Connexion SSH (clé ED25519)
+    |
+frontal - 192.168.25.30
+    |
+MPI et fichier hostfile
+    |
+Cluster Raspberry Pi
+    |
+Calculs Monte-Carlo</pre>
+
+            <h3>Sécurité et validation</h3>
+            <ul>
+                <li>Authentification SSH par une paire de clés dédiée à Apache.</li>
+                <li>Vérification stricte de l'identité du serveur distant.</li>
+                <li>Permissions spécifiques pour protéger les fichiers de clés.</li>
+                <li>Contrôle des scripts autorisés et validation des paramètres transmis.</li>
+                <li>Limitation de la durée d'exécution distante à 120 secondes.</li>
+            </ul>
+            <p>
+                Les tests consignés dans le rapport confirment le bon fonctionnement du ping,
+                du port SSH, de l'authentification et des deux pages web.
+            </p>
+
+            <h3>Compétences mobilisées</h3>
+            <ul>
+                <li>Administration d'un serveur Linux avec Apache2.</li>
+                <li>Développement d'interfaces web dynamiques en PHP.</li>
+                <li>Communication entre machines avec SSH.</li>
+                <li>Configuration et utilisation de MPI.</li>
+                <li>Exécution de programmes Python sur un cluster.</li>
+                <li>Validation des entrées et gestion des retours d'exécution.</li>
+                <li>Diagnostic réseau et configuration des permissions.</li>
+            </ul>
+
+            <h3>Technologies utilisées</h3>
+            <div class="technologies">
+                <span class="tech">Raspberry Pi</span>
+                <span class="tech">Linux</span>
+                <span class="tech">Apache2</span>
+                <span class="tech">PHP</span>
+                <span class="tech">Python</span>
+                <span class="tech">SSH / ED25519</span>
+                <span class="tech">MPI</span>
+                <span class="tech">Monte-Carlo</span>
+            </div>
+
+            <h3>Objectif final</h3>
+            <p>
+                Disposer d'une interface centralisée pour contrôler la connexion au serveur
+                frontal et lancer des calculs Monte-Carlo distribués depuis un navigateur,
+                sans devoir exécuter manuellement chaque commande sur la machine distante.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 – Portfolio Julien</p>
+        <p><a href="https://github.com/julienx-git/julienx-git">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>
